@@ -20,7 +20,7 @@ class DiagnosticLogRepository(
     val logsFlow: StateFlow<List<DiagnosticLog>> = _logsFlow.asStateFlow()
 
     init {
-        log(LogLevel.INFO, "System initialized", "NITC Link Android started")
+        log(LogLevel.INFO, "System initialized", "CampusPulse v1.0.0 started")
     }
 
     fun log(level: LogLevel, event: String, details: String = "") {

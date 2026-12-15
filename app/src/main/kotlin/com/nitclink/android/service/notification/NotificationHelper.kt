@@ -107,7 +107,7 @@ class NotificationHelper(private val context: Context) {
 
         return NotificationCompat.Builder(context, CHANNEL_MONITOR)
             .setSmallIcon(android.R.drawable.stat_notify_sync)
-            .setContentTitle("NITC Link Active")
+            .setContentTitle("CampusPulse Active")
             .setContentText("Monitoring campus Wi-Fi connectivity")
             .setPriority(NotificationCompat.PRIORITY_LOW)
             .setContentIntent(pendingIntent)
