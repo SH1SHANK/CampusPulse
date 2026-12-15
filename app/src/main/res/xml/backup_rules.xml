@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude hardware-encrypted DataStore preferences from cloud backup to prevent orphaned keys -->
+    <exclude domain="root" path="datastore/nitc_link_settings.preferences_pb" />
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>

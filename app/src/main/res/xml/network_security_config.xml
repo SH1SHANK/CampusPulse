@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Scope cleartext HTTP exclusively to NITC campus/hostel captive portal gateways and Apple detection probe -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">172.20.28.1</domain>
+        <domain includeSubdomains="false">172.20.24.1</domain>
+        <domain includeSubdomains="false">172.20.0.1</domain>
+        <domain includeSubdomains="false">172.20.1.1</domain>
+        <domain includeSubdomains="false">172.20.4.1</domain>
+        <domain includeSubdomains="false">172.20.8.1</domain>
+        <domain includeSubdomains="false">172.20.12.1</domain>
+        <domain includeSubdomains="false">172.20.16.1</domain>
+        <domain includeSubdomains="false">172.20.20.1</domain>
+        <domain includeSubdomains="false">172.20.32.1</domain>
+        <domain includeSubdomains="false">172.20.36.1</domain>
+        <domain includeSubdomains="false">172.20.40.1</domain>
+        <domain includeSubdomains="false">captive.apple.com</domain>
+    </domain-config>
+
+    <!-- Strict HTTPS for all other application network traffic -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a bug or connectivity issue in CampusPulse
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android Version
+      placeholder: "e.g. Nothing Phone / Pixel 8, Android 15"
+    validations:
+      required: true
+  - type: input
+    id: network
+    attributes:
+      label: Campus / Hostel Wi-Fi SSID
+      placeholder: "e.g. MBH_2_WiFi, NITC-WIFI-Academic"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and any diagnostic log message (ensure no passwords are included).
+    validations:
+      required: true
